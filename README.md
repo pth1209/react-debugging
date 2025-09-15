@@ -1,73 +1,97 @@
-# React Debugging Challenge
+# ShopEasy - React Shopping Cart Application
 
-A simple React TypeScript application designed for debugging practice. This app contains several intentional bugs that you'll need to identify and fix.
+A modern e-commerce shopping cart application built with React and TypeScript. This project contains intentional bugs for debugging practice.
 
-## About the Application
+## Features
 
-This is a basic React app with the following features:
-
-- **Task Manager**: Add and display tasks (with delete buttons)
-- **Counter**: Increment, decrement, and reset a counter with even/odd indicator
-- **User Profile**: Display user information with a toggle button
-- **Responsive Design**: Clean, modern UI that works on different screen sizes
+- **Product Catalog**: Browse products with filtering and sorting
+- **Shopping Cart**: Add/remove items with quantity management
+- **User Authentication**: Simple login system
+- **Discount System**: Apply coupon codes for discounts
+- **Responsive Design**: Works on desktop and mobile devices
+- **Search Functionality**: Find products by name
+- **Category Filtering**: Filter products by category
 
 ## Getting Started
 
-1. Install dependencies:
+1. **Install Dependencies**
    ```bash
    npm install
    ```
 
-2. Start the development server:
+2. **Start Development Server**
    ```bash
    npm run dev
    ```
 
-3. Open your browser and navigate to the URL shown in the terminal (usually `http://localhost:5173`)
+3. **Open in Browser**
+   Navigate to `http://localhost:5173` (or the URL shown in terminal)
 
-## 🐛 Known Issues
+## Usage
 
-This application contains **3 intentional bugs** for debugging practice:
+- **Browse Products**: View the product catalog, use search and filters
+- **Add to Cart**: Click "Add to Cart" on any product
+- **Manage Cart**: Open cart sidebar, adjust quantities, apply discount codes
+- **Login**: Click login button, use any email/password combination
+- **Checkout**: Process orders through the cart
 
-### Bug #1: Infinite Re-render Issue
-- **Category**: React State Management
-- **Severity**: High (will crash the app)
-- **Symptoms**: The application becomes unresponsive, browser may freeze, or you'll see "Maximum update depth exceeded" error
-- **Component Affected**: Main application logic
+### Discount Code
+Try using the discount code `SAVE10` for a 10% discount!
 
-### Bug #2: TypeScript Type Error
-- **Category**: Type Safety
-- **Severity**: Medium (will prevent compilation)
-- **Symptoms**: TypeScript compiler errors, development server won't start or will show type errors
-- **Component Affected**: Task management functionality
+## 🐛 Debugging Challenge
 
-### Bug #3: Logic Error in Conditional
-- **Category**: JavaScript Logic
-- **Severity**: Low (app runs but behaves incorrectly)
-- **Symptoms**: A feature doesn't work as expected, incorrect behavior in UI updates
-- **Component Affected**: Interactive counter feature
+This application contains **4 subtle bugs** that need to be identified and fixed:
+
+### Bug Categories:
+- **State Management Issues** - Problems with how React state is updated
+- **Memory Management** - Resource cleanup and performance issues  
+- **Logic Errors** - Incorrect conditional logic or comparisons
+- **Async Handling** - Issues with asynchronous operations and timing
+
+### Expected Behavior vs Actual Issues:
+1. **Cart Updates**: Cart should properly reflect quantity changes and additions
+2. **Loading States**: Loading indicators should show/hide correctly
+3. **Discount System**: Discount calculations should work reliably
+4. **Authentication**: Login process should handle loading states properly
 
 ## Debugging Tips
 
-- Open the browser's Developer Tools to see console errors
-- Pay attention to TypeScript compilation errors in your terminal
 - Test all interactive features thoroughly
-- Look for components that don't behave as expected
-- Watch for performance issues or unresponsive behavior
+- Pay attention to state updates and re-renders
+- Check browser console for any errors or warnings
+- Test edge cases (empty states, rapid clicking, etc.)
+- Monitor network requests and async operations
+- Look for memory leaks or performance issues
 
 ## Technologies Used
 
-- React 18
-- TypeScript
-- Vite
-- CSS3
+- **React 18** - UI framework
+- **TypeScript** - Type safety and development experience
+- **Vite** - Build tool and development server
+- **CSS3** - Styling with modern CSS features
 
-## Goal
+## Project Structure
 
-Your mission is to find and fix all three bugs. Once fixed, the application should:
-- Run without any console errors
-- Compile without TypeScript errors  
-- Have all features working as expected
-- Be responsive and performant
+```
+src/
+├── App.tsx              # Main application component
+├── main.tsx             # Application entry point
+├── index.css            # Global styles
+└── components/
+    ├── Header.tsx       # Navigation header
+    ├── ProductCatalog.tsx # Product listing and filters
+    ├── CartSidebar.tsx  # Shopping cart sidebar
+    └── AuthModal.tsx    # Login modal
+```
 
-Happy debugging! 🕵️‍♀️🐛
+## Success Criteria
+
+Once all bugs are fixed, the application should:
+- ✅ Update cart quantities correctly
+- ✅ Show loading states appropriately  
+- ✅ Apply discounts accurately
+- ✅ Handle login flow smoothly
+- ✅ Perform efficiently without memory leaks
+- ✅ Work consistently across user interactions
+
+Happy debugging! 🔍✨

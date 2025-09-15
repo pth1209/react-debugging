@@ -8,7 +8,7 @@ function Counter() {
     setCount(count + 1)
     // BUG #3: Logic error - using assignment (=) instead of comparison (===)
     // This will always set isEven to true instead of checking if count is even
-    setIsEven(count % 2 = 0) // Should be count % 2 === 0
+    setIsEven(count % 2 == 0) // Should be count % 2 === 0
   }
 
   const decrement = () => {

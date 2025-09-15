@@ -3,25 +3,27 @@ import { useState } from 'react'
 interface TaskListProps {
   tasks: string[]
   onAddTask: (task: string) => void
+  onDeleteTask: (index: number) => void
 }
 
 // BUG #2: TypeScript type mismatch
 // The component expects onAddTask to receive a string, but we're passing a number
-function TaskList({ tasks, onAddTask }: TaskListProps) {
+function TaskList({ tasks, onAddTask, onDeleteTask }: TaskListProps) {
   const [newTask, setNewTask] = useState('')
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault()
     if (newTask.trim()) {
       // This should pass newTask (string) but we're passing tasks.length (number)
-      onAddTask(tasks.length) // This will cause a TypeScript error!
+      onAddTask(newTask);
+      // onAddTask(tasks.length) // This will cause a TypeScript error!
       setNewTask('')
     }
   }
 
   const handleDelete = (index: number) => {
-    // This function exists but is never used properly
-    console.log('Deleting task at index:', index)
+    onDeleteTask(index)
+
   }
 
   return (

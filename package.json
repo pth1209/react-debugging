@@ -1,7 +1,7 @@
 {
-  "name": "react-debugging-app",
+  "name": "shopping-cart-app",
   "version": "1.0.0",
-  "description": "A React TypeScript app with intentional bugs for debugging practice",
+  "description": "A React TypeScript shopping cart application",
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",
